@@ -1,4 +1,4 @@
-# Readme Writer
+# readme-writer
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -23,6 +23,37 @@ Ask an AI agent to write a README for a CLI tool, a Terraform module, and a Fast
 2. **Classifies the Archetype** — Picks the project's true archetype and loads its dedicated section blueprint from [`references/archetypes.md`](references/archetypes.md).
 3. **Strips Boilerplate** — Bans generic feature lists, fake badges, and sections that don't apply to the repo.
 4. **Verifies Everything** — Checks that every command, flag, file path, and env var actually exists in the codebase.
+
+---
+
+## Before vs. After (Example: CLI Tool)
+
+**Generic AI README:**
+```markdown
+## Features
+- 🚀 Blazingly fast performance
+- 🔒 Secure by default
+- ✨ Easy to use
+
+## Installation
+npm install my-cli
+npm start
+```
+
+**With `readme-writer`:**
+```markdown
+# my-cli
+
+Convert and validate OpenAPI specs from the terminal.
+
+## Install
+brew install org/tap/my-cli
+
+## Usage
+$ my-cli check ./openapi.yaml
+✓ 14 endpoints valid
+✗ 1 warning: missing description on GET /users
+```
 
 ---
 
@@ -61,6 +92,13 @@ git clone https://github.com/ruthwwikreddy/readme-writer.git ~/.claude/skills/re
 
 ---
 
+## What's Included
+
+- [`SKILL.md`](SKILL.md) — Core workflow, archetype detection table, anti-boilerplate rules, and verification checklist.
+- [`references/archetypes.md`](references/archetypes.md) — Detailed section blueprints, tone guidelines, skip lists, and skeletons for all 10 archetypes.
+
+---
+
 ## Usage
 
 Once installed, prompt your agent naturally:
@@ -75,6 +113,6 @@ Rewrite our README.md to match what this codebase actually does.
 
 ---
 
-## License
+## Author & License
 
-[MIT](LICENSE) — Built by [Ruthwik Reddy](https://www.ruthwikreddy.live/)
+Built by [Ruthwik Reddy](https://www.ruthwikreddy.live/) · Licensed under [MIT](LICENSE)
