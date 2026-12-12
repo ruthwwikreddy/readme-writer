@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "readme-writer": {
+      "commit": "221ac0d06f42c08d70886bc322df9d317aa8e665",
+      "computedHash": "602641e9d58698e113efaa52910e3d210df9616c081d091a9373405f41c08544",
+      "skillPath": "SKILL.md",
+      "source": "ruthwwikreddy/readme-writer",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
