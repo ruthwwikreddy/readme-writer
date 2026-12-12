@@ -1,4 +1,4 @@
-# readme-writer
+# Readme Writer
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -77,4 +77,4 @@ Rewrite our README.md to match what this codebase actually does.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) — Built by [Ruthwik Reddy](https://www.ruthwikreddy.live/)
